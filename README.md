@@ -1,2 +1,4 @@
-# QUAN-LY-TRA-SUA-CHIRODI
-Hệ thống quản lý quán trà sữa Chirơdi - Dự án môn học
+# QUAN-LY-LUC-TRA-SUA
+
+Hệ thống quản lý quán lục trà sữa - Dự án môn học
+
